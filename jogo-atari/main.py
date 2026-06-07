@@ -400,3 +400,4 @@ if __name__ == '__main__':
     jogo = Game()
     # Executa o loop infinito do jogo
     jogo.rodar()
+# melhoria de jogabilidade
